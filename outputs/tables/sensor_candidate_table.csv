@@ -1,0 +1,13 @@
+sensor_id,x,y,cost,reliability,sensor_type
+sensor_01,0.0,0.0,1335.67,0.93,accelerometer
+sensor_02,100.0,5.071,1065.15,0.955,vibration_sensor
+sensor_03,200.0,9.732,1323.99,0.902,accelerometer
+sensor_04,300.0,13.603,1111.56,0.872,vibration_sensor
+sensor_05,400.0,16.373,1202.17,0.918,accelerometer
+sensor_06,500.0,17.817,1010.15,0.849,vibration_sensor
+sensor_07,600.0,17.817,1261.29,0.956,accelerometer
+sensor_08,700.0,16.373,1056.11,0.928,vibration_sensor
+sensor_09,800.0,13.603,1283.5,0.946,accelerometer
+sensor_10,900.0,9.732,1060.23,0.89,vibration_sensor
+sensor_11,1000.0,5.071,1342.14,0.976,accelerometer
+sensor_12,1100.0,0.0,1140.22,0.965,vibration_sensor
